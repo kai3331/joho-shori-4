@@ -139,7 +139,7 @@ h3 {
 .article-image {
     display: block;
     width: 100%;
-    max-width: 600px;
+    max-width: 300px;
     height: auto;
     margin: 20px auto;
     border-radius: 8px;
